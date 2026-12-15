@@ -165,7 +165,17 @@ const footerEmail = `<a href="&#109;ailto&#58;nutty&#64;nuttyskitchen&#46;co&#46
 */
 
 const year = new Date().getFullYear();
-const footerList = `<li><a href="./contact-form.html">Contact Us</a></li><li><a href="https://www.ratufa.io/" target="_blank">ratufa.io</a></li><li><a href="https://icons8.com" target="_blank">icons by icons8</a></li>`;
+const footerList = `<li><a href="./contact-form.html">Contact Us</a></li><li><a href="https://www.ratufa.io/" target="_blank">ratufa.io</a></li><li><a href="https://icons8.com" target="_blank">icons by icons8</a></li><li><a href="https://www.simpleanalytics.com?utm_source=example.com&utm_content=badge" referrerpolicy="origin" target="_blank">
+  <img
+    src="https://simpleanalyticsbadges.com/example.com?background=48647f&text=f1f5f8&logo=ff4f64&radius=3&counter=false"
+    width="105"
+    height="25"
+    alt="Simple Analytics"
+    loading="lazy"
+    referrerpolicy="no-referrer"
+    crossorigin="anonymous"
+  />
+</a></li>`;
 // const terms = `<a href="/terms.html" target="_blank">terms & privacy policy</a>`;
 // const footerIp = `copyright © fishbite ${year}`;
 const footerIp = `<li><a href="/terms.html" target="_blank">terms & privacy policy</a></li><li><p>copyright © fishbite ${year}</p></li>`;
@@ -227,7 +237,7 @@ function navMenu(navContent) {
   for (let prop in navContent) {
     // note root reltive path ( href="/") used for SEO reasons
     tmp = navList.concat(
-      `<li> <a href="/${prop}">${navContent[prop]}</a> </li>`
+      `<li> <a href="/${prop}">${navContent[prop]}</a> </li>`,
     );
 
     // copy tmp to `navList`
